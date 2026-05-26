@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Karnataka Startup Policy Incentive Calculator</title>
+    <meta
+      name="description"
+      content="Founder-first calculator and application guide for Karnataka Startup Policy 2025-30 fiscal incentives."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="brand-strip" aria-label="Partner logos">
+        <a class="logo-tile logo-tile-gok" href="#top" aria-label="Government of Karnataka Department of E, IT and Bt">
+          <img src="assets/gok-itbt-logo-web.png" alt="Government of Karnataka Department of E, IT and Bt">
+          <span>Dept. of E, IT & Bt</span>
+        </a>
+        <a class="logo-tile logo-tile-main" href="#top" aria-label="Startup Karnataka">
+          <img src="assets/startup-karnataka-logo-web.png" alt="Startup Karnataka">
+        </a>
+        <a class="logo-tile" href="#top" aria-label="Karnataka Digital Economy Mission">
+          <img src="assets/kdem-logo-web.png" alt="Karnataka Digital Economy Mission">
+        </a>
+      </div>
+
+      <nav class="topbar" aria-label="Primary navigation">
+        <a class="product-name" href="#top">
+          <span class="product-mark">SK</span>
+          <span>
+            <strong>Fiscal Incentive Desk</strong>
+            <small>Karnataka Startup Policy 2025-30</small>
+          </span>
+        </a>
+        <div class="nav-links">
+          <a href="#calculator">Calculator</a>
+          <a href="#navigator">Incentives</a>
+          <a href="#faq">FAQ</a>
+          <a class="nav-cta" href="https://chat.whatsapp.com/KkAWubFetQ2ASQ2kCFqSMm">WhatsApp Support</a>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Founder-ready policy calculator</p>
+          <h1>Know your incentive, claim estimate, documents, and next action before applying.</h1>
+          <p class="lede">
+            Built from the Karnataka Startup Policy 2025-30 OPG so founders can move from
+            confusion to submission without reading 100 pages.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#calculator">Start Calculation</a>
+            <a class="button secondary" href="#quick-links">Open Forms & Annexures</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="What this tool covers">
+          <div class="hero-card-top">
+            <span>8 incentives</span>
+            <span>OPG mapped</span>
+          </div>
+          <h2>One clean founder workflow</h2>
+          <ol>
+            <li>Confirm base eligibility.</li>
+            <li>Pick the incentive and enter expenses.</li>
+            <li>Review policy caps, blockers, and claim window.</li>
+            <li>Open the correct form and document folder.</li>
+            <li>Track the submission or log a support issue.</li>
+          </ol>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="quick-links section" id="quick-links" aria-label="Important links">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdiZM7SwC6CL2b2kJgCAjACv8FVgqXzYZqnpj0n-qfE7vZIyA/viewform">
+          <span>01</span>
+          <strong>Startup Karnataka / KITS Registration</strong>
+          <small>Mandatory before fiscal incentive claims</small>
+        </a>
+        <a href="https://karnatakadigital-my.sharepoint.com/:f:/g/personal/vikas_vishwakarma_karnatakadigital_in/IgAmDJC0LXVsT4yWD2fmmkDCAd-nsJB4-JnmRiHs0mlvFqA?e=g14TrC">
+          <span>02</span>
+          <strong>Common Annexure & Affidavit Folder</strong>
+          <small>Templates, statements, affidavit drafts</small>
+        </a>
+        <a href="https://docs.google.com/forms/d/1NOs46VavazTo-2LurzfV-mDaaf_4cl46ii1U4z7soLw/viewform">
+          <span>03</span>
+          <strong>Application Tracker / Issue Log</strong>
+          <small>Fill after applying or when blocked</small>
+        </a>
+      </section>
+
+      <section class="section status-grid" aria-label="Policy coverage">
+        <article>
+          <strong>8</strong>
+          <span>Fiscal incentives currently mapped</span>
+        </article>
+        <article>
+          <strong>Rules</strong>
+          <span>Caps, timelines, blockers, and documents included</span>
+        </article>
+        <article>
+          <strong>Mobile</strong>
+          <span>Designed for founders applying from phones</span>
+        </article>
+      </section>
+
+      <section class="section" id="eligibility">
+        <div class="section-heading">
+          <p class="eyebrow">Step 1</p>
+          <h2>Base Eligibility Check</h2>
+          <p>
+            Use this before calculating. The OPG requires a valid Karnataka Startup registration
+            number, operation in Karnataka, no duplicate benefit for the same expense, and compliance
+            with the startup definition.
+          </p>
+        </div>
+
+        <form class="checker" id="eligibilityForm">
+          <label>
+            Startup Karnataka / KITS registered?
+            <select name="registered">
+              <option value="yes">Yes</option>
+              <option value="no">No / not sure</option>
+            </select>
+          </label>
+          <label>
+            Entity operates in Karnataka?
+            <select name="karnataka">
+              <option value="yes">Yes</option>
+              <option value="no">No</option>
+            </select>
+          </label>
+          <label>
+            Years since incorporation
+            <select name="age">
+              <option value="0-3">0-3 years</option>
+              <option value="4-5">4-5 years</option>
+              <option value="6-10">6-10 years</option>
+              <option value="10plus">More than 10 years</option>
+            </select>
+          </label>
+          <label>
+            Annual turnover ever crossed Rs. 200 crore?
+            <select name="turnover">
+              <option value="no">No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </label>
+          <label>
+            Same expense claimed under another GoK / GoI scheme?
+            <select name="duplicate">
+              <option value="no">No</option>
+              <option value="yes">Yes / not sure</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit">Check Readiness</button>
+        </form>
+
+        <div class="result-box" id="eligibilityResult" role="status" aria-live="polite">
+          Complete the five checks to see whether you should proceed, register first, or ask support.
+        </div>
+      </section>
+
+      <section class="calculator-band" id="calculator">
+        <div class="section calculator-inner">
+          <div class="section-heading split">
+            <div>
+              <p class="eyebrow">Step 2</p>
+              <h2>Detailed Policy Calculator</h2>
+              <p>
+                Select an incentive and enter the expense details. The calculator applies the OPG
+                formula, caps, eligibility gates, and practical support warnings.
+              </p>
+            </div>
+            <label class="select-control">
+              <span>Select incentive</span>
+              <select id="calculatorSelect"></select>
+            </label>
+          </div>
+
+          <div class="calculator-grid">
+            <section class="calc-panel" aria-labelledby="calcTitle">
+              <div class="calc-header">
+                <div>
+                  <p class="eyebrow" id="calcSource">OPG rule</p>
+                  <h3 id="calcTitle">Select an incentive</h3>
+                </div>
+                <span class="badge" id="calcBadge">Calc</span>
+              </div>
+              <p id="calcDescription" class="calc-description"></p>
+              <div class="fact-grid" id="calcFacts"></div>
+              <div id="calculatorFields" class="calc-fields"></div>
+            </section>
+
+            <aside class="result-card" aria-live="polite">
+              <p class="eyebrow">Estimated eligible support</p>
+              <output id="claimAmount">Rs. 0</output>
+              <p id="claimFormula" class="formula-note">Enter values to calculate.</p>
+              <div class="result-breakdown" id="claimBreakdown"></div>
+              <div class="apply-next">
+                <a id="calcApplyLink" class="button primary" href="#navigator">Open Form</a>
+                <a id="calcDocsLink" class="button light" href="#navigator">Open Annexures</a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="navigator">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Step 3</p>
+            <h2>Policy Navigator</h2>
+            <p>
+              Search by expense, document, doubt, or incentive name. Each card gives the policy
+              answer, documents, blockers, and links.
+            </p>
+          </div>
+          <label class="select-control">
+            <span>Search incentives</span>
+            <input id="searchInput" type="search" placeholder="Try patent, GST, interns, cloud...">
+          </label>
+        </div>
+        <div class="cards" id="incentiveCards"></div>
+      </section>
+
+      <section class="section founder-flow" id="process">
+        <div class="section-heading">
+          <p class="eyebrow">Step 4</p>
+          <h2>Founder Submission Flow</h2>
+          <p>Use this sequence to reduce back-and-forth with the support team.</p>
+        </div>
+        <div class="steps">
+          <article>
+            <span>1</span>
+            <h3>Register</h3>
+            <p>Complete Startup Karnataka / KITS registration and keep the registration number ready.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3>Calculate</h3>
+            <p>Use the selected incentive calculator to estimate claim value and identify blockers.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3>Prepare</h3>
+            <p>Attach invoices, receipts, returns, bank proofs, CA statements, and notarised affidavit.</p>
+          </article>
+          <article>
+            <span>4</span>
+            <h3>Apply</h3>
+            <p>Submit the correct application form and verify uploaded details before final submission.</p>
+          </article>
+          <article>
+            <span>5</span>
+            <h3>Track</h3>
+            <p>After applying, update the tracker. If blocked, log the issue for targeted support.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="section-heading">
+          <p class="eyebrow">Founder FAQ</p>
+          <h2>Answers That Prevent Rework</h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Can I apply without Startup Karnataka / KITS registration?</summary>
+            <p>No. For fiscal incentives, the OPG requires KITS registration, a valid Karnataka Startup registration number, and operation in Karnataka.</p>
+          </details>
+          <details>
+            <summary>Can I claim the same reimbursement under another government scheme?</summary>
+            <p>No duplicate benefit should be claimed for the same expense. If any support was received from GoK, GoI, MeitY, Startup India, or another scheme, disclose it before applying.</p>
+          </details>
+          <details>
+            <summary>Is the calculator final approval?</summary>
+            <p>No. It is a founder guidance estimate based on the OPG. KITS reviews eligibility and documents. The Approval Committee approves the final reimbursement amount.</p>
+          </details>
+          <details>
+            <summary>When should I fill the tracker form?</summary>
+            <p>Fill the tracker after submitting applications. If you face a roadblock while applying, use the same tracker to log the issue so the support team can respond.</p>
+          </details>
+          <details>
+            <summary>Do I need notarised affidavits?</summary>
+            <p>Yes, most fiscal incentives require a notarised affidavit. Internship support has a separate internship affidavit format. Use the common reference folder before submitting.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <div class="mobile-action-bar" aria-label="Mobile quick actions">
+      <a href="#calculator">Calculate</a>
+      <a href="https://docs.google.com/forms/d/1NOs46VavazTo-2LurzfV-mDaaf_4cl46ii1U4z7soLw/viewform">Tracker</a>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-logos">
+        <img src="assets/startup-karnataka-logo-web.png" alt="Startup Karnataka">
+        <img src="assets/kdem-logo-web.png" alt="Karnataka Digital Economy Mission">
+      </div>
+      <p>Founder Fiscal Incentive Desk for Karnataka Startup Policy 2025-30.</p>
+      <p class="fine-print">Guidance only. Final eligibility, claim quantum, approval, and disbursement are as per OPG, KITS review, Approval Committee decision, and budget availability.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
